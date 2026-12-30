@@ -105,7 +105,7 @@
   },
   {
     "name": "Invest",
-    "description": "Our treasuries run low. Gifts of Gold are worth more Influence for the next [duration] turns.",
+    "description": "Our treasuries run low. Gifts of Gold are worth [50]% more Influence for the next [duration] turns.",
     "duration": 20,
     "influence": 0,
     "weightForCityStateType": {
